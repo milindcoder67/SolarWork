@@ -1,3 +1,5 @@
 # PCB designs
 
-This folder is reserved for PCB design files to be added later.
+## G491RE sensor board
+
+The `g491re/` folder contains the Altium schematic (`.SchDoc`) and PCB layout (`.PcbDoc`). The original project file (`.PrjPcb`) is not included.
